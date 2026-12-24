@@ -4,6 +4,11 @@ All notable changes are documented here. The project follows [Semantic Versionin
 
 ## [Unreleased]
 
+### Changed
+- Security: `SECURITY.md` (private reporting through GitHub), Dependabot updates for the Composer dependencies and
+  the GitHub Actions, and a `composer audit` step in CI. The actions are pinned to commit hashes, with
+  `actions/checkout` 7 instead of 4.
+
 ## [0.2.0] - 2026-11-05
 
 ### Added
